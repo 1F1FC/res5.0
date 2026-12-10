@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve v75/v76 recovery hashes across Windows and Linux checkouts.
+Scripts/Scene/3/scene3_group*.lua text eol=lf
+BinOutput/Scene/LevelLayout/scene100_levelLayout.json text eol=lf
+BinOutput/Scene/SceneNpcBornNoGroup/scene100_npcborn_nogroup.json text eol=lf
+BinOutput/Scene/WorldArea/scene100_worldArea.json text eol=lf
+BinOutput/LevelDesign/Routes/scene100_-1_-1_routes.json text eol=lf
+BinOutput/LevelDesign/Routes/scene100_-1_0_routes.json text eol=lf
+BinOutput/LevelDesign/Routes/scene100_0_-1_routes.json text eol=lf
+BinOutput/LevelDesign/Routes/scene100_0_0_routes.json text eol=lf
+BinOutput/LevelDesign/Routes/scene100_1_0_routes.json text eol=lf
